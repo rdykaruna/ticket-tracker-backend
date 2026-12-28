@@ -9,8 +9,3 @@ WORKDIR /app
 COPY --from=build /app/target/*.jar app.jar
 EXPOSE 8080
 ENTRYPOINT ["java", "-jar", "app.jar"]
-<<<<<<< HEAD
-=======
-
-
->>>>>>> a989e189b00bc0ff263cbb218d2b7b87a7c65a02

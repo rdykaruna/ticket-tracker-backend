@@ -10,8 +10,13 @@ public class CorsConfig implements WebMvcConfigurer {
     @Override
     public void addCorsMappings(CorsRegistry registry) {
         registry.addMapping("/api/**")
-                .allowedOrigins("https://ticket-tracker-frontend-mauve.vercel.app")
-                .allowedMethods("GET", "POST", "PATCH", "DELETE", "OPTIONS")
-                .allowedHeaders("*");
+            .allowedOriginPatterns(
+                "https://ticket-tracker-frontend-4-55.vercel.app",
+                "https://ticket-tracker-frontend-4-55-git-main-karunakaranm7777777-4019.vercel.app",
+                "https://ticket-tracker-frontend-mauve.vercel.app",
+                "https://*.vercel.app"
+            )
+            .allowedMethods("GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS")
+            .allowedHeaders("*");
     }
 }
